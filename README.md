@@ -21,6 +21,6 @@ Where:
 - **Total Amount:** $1,100
 
 ## How to Use
-1. Clone or download this repository.
-2. Open the project file or run the script/application.
+1. Clone or download this repository
+2. Open the project file or run the script/application
 3. Enter the principal, rate, and time to calculate the simple interest.
